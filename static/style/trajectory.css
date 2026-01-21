@@ -1,0 +1,756 @@
+/*
+ * Custom stylesheet for the education trajectory page.
+ * This file completely replaces the previous version while preserving
+ * all existing IDs, names and data attributes used by the backend and JS.
+ * The design is inspired by trajectory_result.png with a modern,
+ * glass‑like interface, soft gradients and responsive behaviour.
+ */
+
+/* Colour and layout variables */
+:root {
+	--primary-start: #4f8cff;
+	--primary-end: #60a5fa;
+	--primary-text: #1f3368;
+	--subtitle-color: #6b7280;
+	--card-bg: rgba(255, 255, 255, 0.6);
+	--card-border: rgba(255, 255, 255, 0.4);
+	--card-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+	--accent-tips: #f59e0b;
+	--accent-resources: #10b981;
+
+	/* Timeline sizing variables used to align the connecting line through circle centres.
+     These values are adjusted in media queries below. */
+	--circle-size: 72px;
+	--timeline-item-width: 120px;
+}
+
+/* Reset and base styles */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+		Helvetica Neue, Arial, 'Noto Sans', sans-serif;
+	color: var(--primary-text);
+	background: url('/static/img/bg.png') center/cover no-repeat;
+	min-height: 100vh;
+	line-height: 1.5;
+}
+
+.page-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 2rem 1rem;
+	animation: fade-slide-up 0.6s ease forwards;
+}
+
+/* Header */
+.header {
+	text-align: center;
+	margin-bottom: 3rem;
+}
+
+.return-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	color: var(--primary-end);
+	text-decoration: none;
+	font-size: 0.95rem;
+	transition: color 0.2s ease;
+}
+
+.return-link .icon {
+	width: 1rem;
+	height: 1rem;
+}
+
+.return-link:hover {
+	color: var(--primary-start);
+}
+
+.title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin: 0.5rem 0;
+	color: var(--primary-text);
+}
+
+.subtitle {
+	font-size: 1rem;
+	color: var(--subtitle-color);
+	margin: 0 auto 2rem;
+	max-width: 600px;
+}
+
+.edit-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	border: 1px solid var(--primary-end);
+	color: var(--primary-end);
+	background-color: rgba(255, 255, 255, 0.3);
+	border-radius: 8px;
+	padding: 0.5rem 1rem;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.edit-button .icon {
+	width: 1rem;
+	height: 1rem;
+}
+
+.edit-button:hover {
+	background-color: rgba(255, 255, 255, 0.5);
+	color: var(--primary-start);
+}
+
+/* Timeline */
+.timeline-section {
+	overflow-x: visible;
+	position: relative;
+	padding-bottom: 3rem;
+}
+
+.timeline-wrapper {
+	display: flex;
+	justify-content: space-between;
+	position: relative;
+	min-width: 700px;
+	padding: 0 1rem;
+}
+
+.timeline-line {
+	position: absolute;
+	top: calc(var(--circle-size) / 2 - 1px);
+	/* The connecting line starts after the first circle and ends before the last circle. */
+	left: calc(var(--timeline-item-width) / 2);
+	right: calc(var(--timeline-item-width) / 2);
+	height: 2px;
+	background: linear-gradient(
+		to right,
+		var(--primary-start),
+		var(--primary-end)
+	);
+	z-index: 0;
+}
+
+.timeline-item {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	flex-shrink: 0;
+	width: var(--timeline-item-width);
+	padding: 0 10px;
+}
+
+.circle {
+	width: var(--circle-size);
+	height: var(--circle-size);
+	border-radius: 50%;
+	background: linear-gradient(135deg, var(--primary-start), var(--primary-end));
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+	font-weight: 700;
+	font-size: 1.5rem;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	z-index: 1;
+}
+
+.timeline-item:hover .circle {
+	transform: scale(1.05);
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3), 0 0 12px rgba(255, 255, 255, 0.5);
+}
+
+.timeline-item.active .circle {
+	transform: scale(1.08);
+	box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35), 0 0 18px rgba(255, 255, 255, 0.6);
+}
+
+.month-label {
+	margin-top: 0.5rem;
+	font-size: 0.875rem;
+	font-weight: 500;
+	color: var(--primary-text);
+	text-align: center;
+}
+
+.tooltip {
+	position: absolute;
+	top: calc(100% + 18px);
+	bottom: auto;
+	left: 50%;
+	transform: translateX(-50%) scale(0.95);
+	width: 320px;
+	max-width: 90vw;
+	padding: 1rem 1.25rem;
+	background: rgba(255, 255, 255, 0.9);
+	border: 1px solid rgba(255, 255, 255, 0.4);
+	border-radius: 16px;
+	backdrop-filter: blur(20px);
+	box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition: opacity 0.3s ease, transform 0.3s ease;
+	z-index: 5;
+	color: var(--primary-text);
+}
+
+.tooltip::after {
+	content: '';
+	position: absolute;
+	bottom: 100%;
+	left: 50%;
+	transform: translateX(-50%) rotate(180deg);
+	border-width: 10px;
+	border-style: solid;
+	border-color: rgba(255, 255, 255, 0.9) transparent transparent transparent;
+	filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.1));
+}
+
+.timeline-item:hover .tooltip,
+.timeline-item.active .tooltip {
+	opacity: 1;
+	visibility: visible;
+	transform: translateX(-50%) scale(1);
+	pointer-events: auto;
+}
+
+.tooltip-inner > div {
+	margin-bottom: 0.5rem;
+	display: flex;
+	align-items: flex-start;
+	gap: 0.5rem;
+}
+
+.tooltip-inner > div:last-child {
+	margin-bottom: 0;
+}
+
+.emoji {
+	font-size: 1.2rem;
+	flex-shrink: 0;
+}
+
+/* Cards */
+.cards-section {
+	display: grid;
+	gap: 1.5rem;
+	margin-bottom: 4rem;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+	background: var(--card-bg);
+	border: 1px solid var(--card-border);
+	border-radius: 20px;
+	padding: 1.5rem;
+	backdrop-filter: blur(20px);
+	box-shadow: var(--card-shadow);
+	display: flex;
+	flex-direction: column;
+	/* Align content at the top rather than distributing space */
+	justify-content: flex-start;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 1rem;
+}
+
+.card-icon {
+	width: 40px;
+	height: 40px;
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+}
+
+.target-icon {
+	background: linear-gradient(135deg, var(--primary-start), var(--primary-end));
+}
+
+.tips-icon {
+	background: var(--accent-tips);
+}
+
+.resources-icon {
+	background: var(--accent-resources);
+}
+
+.card-title {
+	margin: 0;
+	font-size: 1.25rem;
+	font-weight: 600;
+	color: var(--primary-text);
+}
+
+.card-text {
+	margin: 0;
+	font-size: 1rem;
+	line-height: 1.5;
+	color: var(--primary-text);
+}
+
+.card-list {
+	list-style: none;
+	padding-left: 0;
+	margin: 0;
+}
+
+/* List item styles for risks and resources */
+.risk-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.5rem;
+	margin-bottom: 0.5rem;
+	font-size: 1rem;
+	color: var(--primary-text);
+}
+
+.risk-item:last-child {
+	margin-bottom: 0;
+}
+
+.bullet {
+	color: var(--accent-tips);
+	flex-shrink: 0;
+}
+
+.resource-item {
+	border-left: 2px solid rgba(79, 140, 255, 0.3);
+	padding-left: 0.75rem;
+	margin-bottom: 0.5rem;
+}
+
+.resource-item:last-child {
+	margin-bottom: 0;
+}
+
+.resource-link {
+	color: var(--primary-start);
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.resource-link:hover {
+	text-decoration: underline;
+}
+
+.resource-level {
+	font-size: 0.85rem;
+	color: var(--subtitle-color);
+}
+
+@keyframes fade-slide-up {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+	.title {
+		font-size: 2rem;
+	}
+	.timeline-wrapper {
+		min-width: 600px;
+	}
+	/* Resize circle and timeline item through CSS variables */
+	:root {
+		--circle-size: 64px;
+		--timeline-item-width: 100px;
+	}
+	.circle {
+		font-size: 1.25rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+		animation: none !important;
+	}
+}
+
+/* Loader and utility classes used by JS */
+.loader {
+	display: inline-block;
+	animation: spin 1s linear infinite;
+}
+
+.hidden {
+	display: none !important;
+}
+
+@keyframes spin {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* Tailwind-like utility classes for dynamic content added by JS */
+.text-blue-600 {
+	color: var(--primary-start);
+}
+
+.hover\:underline:hover {
+	text-decoration: underline;
+}
+
+/* ------------------------------------------------------------------------- */
+/* Modal styles derived from progress.css for the adapt dialog */
+/* These rules style the overlay and modal for plan adaptation. */
+
+/* Overlay: darkened background with blur */
+.adapt-modal-overlay {
+	position: fixed;
+	inset: 0;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	background: rgba(13, 37, 64, 0.45);
+	backdrop-filter: blur(4px);
+	z-index: 1001;
+	opacity: 0;
+	transition: opacity 0.3s ease;
+}
+
+.adapt-modal-overlay.active {
+	display: flex;
+	opacity: 1;
+}
+
+/* Dialog card */
+.modal.adapt-modal {
+	background: linear-gradient(180deg, #ffffff 0%, #f7faff 100%);
+	border-radius: 24px;
+	box-shadow: 0 20px 60px rgba(13, 37, 64, 0.2);
+	width: min(720px, calc(100% - 48px));
+	padding: 28px 28px 24px;
+	position: relative;
+	transform: scale(0.96);
+	opacity: 0;
+	transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.adapt-modal-overlay.active .modal.adapt-modal {
+	transform: scale(1);
+	opacity: 1;
+}
+
+/* Close icon in the corner */
+.modal-close.adapt-close {
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	border: none;
+	background: none;
+	font-size: 26px;
+	line-height: 1;
+	color: #c1cde6;
+	cursor: pointer;
+}
+
+.modal-close.adapt-close:hover {
+	color: #3f8efc;
+}
+
+/* Subtitle inside modal */
+.modal-subtitle {
+	font-size: 15px;
+	line-height: 1.5;
+	color: #6b7fa6;
+	max-width: 420px;
+	margin: 0 0 24px;
+}
+
+/* Textarea for user input */
+.modal-textarea {
+	background: #f8fbff;
+	border: 1px solid #d6e3ff;
+	border-radius: 14px;
+	width: 100%;
+	min-height: 120px;
+	padding: 12px;
+	font-size: 15px;
+	resize: vertical;
+	outline: none;
+	box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+		Helvetica Neue, Arial, 'Noto Sans', sans-serif;
+}
+
+.modal-textarea::placeholder {
+	color: #9aa9c6;
+}
+
+/* Action buttons inside modal */
+.modal-actions.adapt-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 16px;
+	margin-top: 24px;
+}
+
+.cancel-button.adapt-cancel {
+	border: none;
+	outline: none;
+	background: #f0f4ff;
+	color: #3f8efc;
+	border-radius: 50px;
+	padding: 10px 24px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.cancel-button.adapt-cancel:hover {
+	filter: brightness(1.05);
+}
+
+.send-button.adapt-send {
+	border: none;
+	outline: none;
+	cursor: pointer;
+	background: linear-gradient(180deg, #4d8dff 0%, #3f7cff 100%);
+	color: #ffffff;
+	padding: 14px 32px;
+	border-radius: 999px;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1;
+	box-shadow: 0 8px 20px rgba(63, 142, 252, 0.35);
+	transition: filter 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.send-button.adapt-send:hover {
+	filter: brightness(1.05);
+}
+
+.send-button.adapt-send:active {
+	transform: translateY(1px);
+}
+
+.send-button.adapt-send:focus-visible {
+	outline: none;
+	box-shadow: 0 0 0 4px rgba(63, 142, 252, 0.25),
+		0 8px 20px rgba(63, 142, 252, 0.35);
+}
+
+.result-text {
+	display: block;
+	margin-top: 0.25rem;
+	line-height: 1.5;
+}
+.focus-text {
+	display: block;
+	margin-top: 0.25rem;
+	line-height: 1.5;
+}
+.adapt-modal-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 999;
+	display: none; /* управляется через класс active */
+	align-items: center;
+	justify-content: center;
+
+	background-color: rgba(255, 255, 255, 0.08); /* слегка светлая прозрачность */
+	backdrop-filter: blur(12px);
+	-webkit-backdrop-filter: blur(12px);
+
+	transition: opacity 0.3s ease;
+}
+.adapt-modal-overlay.active {
+	display: flex;
+	opacity: 1;
+}
+.cta-wrapper {
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 48px;
+	position: relative;
+	z-index: 2;
+}
+
+.adapt-button {
+	border: none;
+	border-radius: 50px;
+	padding: 16px 32px;
+	font-size: 16px;
+	font-weight: 600;
+	color: #ffffff;
+	cursor: pointer;
+	background: linear-gradient(180deg, #3f8efc 0%, #337cf7 100%);
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+.adapt-button:hover {
+	filter: brightness(1.05);
+	box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+/* Spinner inside button */
+.btn-spinner {
+	width: 18px;
+	height: 18px;
+	border: 3px solid rgba(255, 255, 255, 0.4);
+	border-top-color: #ffffff;
+	border-radius: 50%;
+	animation: spin 1s linear infinite;
+	margin-left: 12px;
+}
+
+/* Hidden utility */
+.hidden {
+	display: none;
+}
+
+/* Loading state */
+.adapt-button.loading {
+	pointer-events: none;
+	opacity: 0.85;
+}
+
+@keyframes spin {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+@media (max-width: 600px) {
+	:root {
+		--circle-size: 56px;
+	}
+
+	.timeline-line {
+		display: none;
+	}
+	.timeline-wrapper {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		min-width: auto;
+		padding: 0;
+		overflow: visible;
+	}
+
+	.timeline-item {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		justify-content: flex-start;
+		width: auto; /* <<< ключевой момент */
+		max-width: 320px;
+		gap: 16px;
+		margin-bottom: 28px;
+		position: relative;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.timeline-item:last-child {
+		margin-bottom: 0;
+	}
+
+	.circle {
+		width: var(--circle-size);
+		height: var(--circle-size);
+		font-size: 1.1rem;
+		flex-shrink: 0;
+		position: relative;
+		z-index: 1;
+	}
+
+	/* Линия строго из центра круга вниз */
+	.timeline-item .circle::after {
+		content: '';
+		position: absolute;
+		top: 100%;
+		left: 50%;
+		transform: translateX(-50%);
+		width: 2px;
+		height: 28px;
+		background: linear-gradient(
+			to bottom,
+			var(--primary-start),
+			var(--primary-end)
+		);
+		z-index: 0;
+	}
+
+	.timeline-item:last-child .circle::after {
+		display: none;
+	}
+
+	.month-label {
+		margin: 0;
+		text-align: left;
+		white-space: normal;
+		font-size: 1rem;
+		color: var(--primary-text);
+	}
+
+	.tooltip {
+		position: absolute;
+		top: calc(100% + 8px);
+		left: 50%;
+		transform: translateX(-50%);
+		width: 260px;
+		max-width: 90vw;
+		padding: 0.75rem 1rem;
+		text-align: left;
+		z-index: 5;
+	}
+
+	.tooltip-inner > div {
+		font-size: 0.875rem;
+		align-items: flex-start;
+	}
+	.adapt-modal-overlay {
+		align-items: flex-start; /* прижимаем вверх */
+		padding-top: 200px; /* отступ сверху */
+		overflow-y: auto; /* скролл если нужно */
+	}
+	.cta-wrapper {
+		justify-content: center;
+		margin-top: 24px;
+	}
+	.modal.adapt-modal {
+		width: calc(100% - 32px); /* на всю ширину с отступами */
+		border-radius: 16px;
+		margin: 0 auto;
+	}
+}

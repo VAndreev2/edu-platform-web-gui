@@ -1,0 +1,236 @@
+/*
+ * Стили для страницы состояния «нет плана». 
+ * Этот файл использует ту же типографику, цветовую палитру и формы,
+ * что и в существующем проекте, чтобы обеспечить визуальную целостность.
+ */
+
+/* Базовые настройки и фон */
+body {
+	margin: 0;
+	font-family: 'Inter', sans-serif;
+	color: #0d2540;
+	/* используем тот же фон, что и в index.css */
+	background: url('../img/bg.png') no-repeat center top;
+	background-size: cover;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+}
+
+/* Верхняя панель */
+.header {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 16px 24px;
+	margin-top: 20px;
+	border-radius: 16px;
+	background: transparent;
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.logo-icon {
+	height: 48px;
+	width: auto;
+}
+
+.logo-text {
+	display: none;
+}
+
+/* Кнопка профиля пользователя */
+.profile-button {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 12px;
+	font-weight: 500;
+	font-size: 16px;
+	color: #0d2540;
+	background: #ffffff;
+	border-radius: 100px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+	border: none;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+.profile-button:hover {
+	background: #f0f4ff;
+}
+
+.profile-button .avatar {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+}
+
+.profile-button .dropdown-icon {
+	font-size: 12px;
+	margin-left: 4px;
+	line-height: 1;
+}
+
+/* Основной контент */
+.main-content {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: 40px 20px;
+}
+
+/* Заголовок страницы */
+.page-title {
+	margin: 0;
+	margin-bottom: 40px;
+	font-size: 36px;
+	font-weight: 700;
+	color: #0d2540;
+}
+
+/* Блок пустого состояния */
+.empty-state {
+	max-width: 600px;
+	width: 100%;
+	animation: fadeSlideUp 0.8s ease forwards;
+}
+
+.empty-title {
+	margin: 0;
+	margin-bottom: 8px;
+	font-size: 32px;
+	font-weight: 700;
+	color: #0d2540;
+}
+
+.empty-subtitle {
+	margin: 0;
+	margin-bottom: 40px;
+	font-size: 20px;
+	font-weight: 500;
+	color: #425d8c;
+}
+
+.robot-illustration {
+	width: 100%;
+	max-width: 1200px;
+	height: auto;
+	margin: 0 auto 40px;
+	display: block;
+	animation: fadeSlideUp 1s ease forwards 0.1s;
+}
+
+/* Кнопка «Сгенерировать план» */
+.generate-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+	padding: 16px 48px;
+	font-size: 18px;
+	font-weight: 600;
+	color: #ffffff;
+	border: none;
+	border-radius: 50px;
+	background: linear-gradient(180deg, #3f8efc 0%, #337cf7 100%);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	cursor: pointer;
+	transition: filter 0.3s ease, box-shadow 0.3s ease;
+	animation: fadeSlideUp 0.9s ease forwards 0.2s;
+}
+
+.generate-button:hover {
+	filter: brightness(1.05);
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.generate-button img {
+	width: 28px;
+	height: 28px;
+}
+
+/* Анимация появления с эффектом сдвига вверх */
+@keyframes fadeSlideUp {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Учитываем настройку prefers-reduced-motion: отключаем анимации */
+@media (prefers-reduced-motion: reduce) {
+	.empty-state,
+	.robot-illustration,
+	.generate-button {
+		animation: none;
+	}
+}
+
+/* Адаптивные стили */
+@media (max-width: 768px) {
+	.main-content {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center; /* 💡 центр по вертикали */
+		padding: 40px 20px 24px;
+		text-align: center;
+	}
+
+	.empty-state {
+		margin-top: 0;
+	}
+
+	.generate-button {
+		width: 100%;
+		max-width: 320px;
+	}
+
+	.robot-illustration {
+		max-width: 320px;
+		width: 100%;
+		margin-bottom: 32px;
+	}
+
+	.page-title {
+		font-size: 26px;
+		margin-bottom: 20px;
+	}
+
+	.empty-title {
+		font-size: 22px;
+		margin-bottom: 6px;
+	}
+
+	.empty-subtitle {
+		font-size: 16px;
+		margin-bottom: 24px;
+	}
+	.generate-button {
+		padding: 14px 24px; /* симметрично по вертикали */
+		font-size: 16px;
+		line-height: 1; /* 💥 ключ к ровному вертикальному центру */
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		height: auto; /* вдруг высота фиксировалась */
+		text-align: center;
+	}
+
+	.generate-button span {
+		display: inline-block;
+		vertical-align: middle;
+	}
+}

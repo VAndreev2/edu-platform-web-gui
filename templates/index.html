@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Цифровой наставник</title>
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="{{ url_for('static', path='img/icon.svg') }}"
+		/>
+		<!-- Google Fonts -->
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<!-- Основные стили -->
+		<link
+			rel="stylesheet"
+			href="{{ url_for('static', path='style/index.css') }}"
+		/>
+	</head>
+
+	<body>
+		<div class="wrapper">
+			<!-- Header -->
+			<header class="header logo-centered">
+				<div class="logo">
+					<img
+						src="{{ url_for('static', path='img/logo.png') }}"
+						alt="Цифровой наставник"
+						class="logo-icon"
+					/>
+				</div>
+			</header>
+
+			<!-- Hero -->
+			<section class="hero">
+				<h1>Приветствуем вас!</h1>
+				<p>Выберите сервис, который вам нужен:</p>
+			</section>
+
+			<!-- Cards -->
+			<section class="cards">
+				<!-- Card 1 -->
+				<div class="card">
+					<h2>Генератор ИТО</h2>
+					<p>
+						Создание индивидуальных траекторий обучения для достижения целей
+					</p>
+
+					<div class="illustration">
+						<img
+							src="{{ url_for('static', path='img/robot.png') }}"
+							alt="Иллюстрация генератора ИТО"
+						/>
+					</div>
+
+					<button
+						type="button"
+						class="primary-button"
+						onclick="window.location.href = '/form'"
+					>
+						<img
+							src="{{ url_for('static', path='img/icon_button_1.png') }}"
+							alt=""
+						/>
+						<span>Создать траекторию</span>
+					</button>
+				</div>
+
+				<!-- Card 2 -->
+				<div class="card">
+					<h2>Мониторинг обучения</h2>
+					<p>
+						Анализ прогресса и адаптация плана обучения на основе обратной связи
+					</p>
+
+					<div class="illustration">
+						<img
+							src="{{ url_for('static', path='img/analyze.png') }}"
+							alt="Иллюстрация мониторинга"
+						/>
+					</div>
+
+					<button type="button" class="primary-button" id="goProgressBtn">
+						<img
+							src="{{ url_for('static', path='img/icon_button_2.png') }}"
+							alt=""
+						/>
+						<span>Мой прогресс</span>
+					</button>
+				</div>
+			</section>
+		</div>
+
+		<!-- Page animation -->
+		<script>
+			window.addEventListener('load', function () {
+				if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+					document.body.classList.add('no-motion')
+					return
+				}
+				document.body.classList.add('page-loaded')
+			})
+			document.addEventListener('DOMContentLoaded', () => {
+				const btn = document.getElementById('goProgressBtn')
+				if (!btn) return
+
+				const text = btn.querySelector('span')
+
+				btn.addEventListener('click', () => {
+					btn.classList.add('loading')
+					text.textContent = 'Загрузка…'
+
+					setTimeout(() => {
+						window.location.href = '/progress'
+					}, 50)
+				})
+			})
+		</script>
+	</body>
+</html>

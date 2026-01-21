@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+.env
+
+# Git
+.git
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+
+# Tests
+ml/test/
+test/
+
+# Desktop GUI (не для Docker)
+GUI/
+
+# Datasets
+dataset/
+
+# Virtual environments
+.venv/
+venv/

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Нет планов — Цифровой наставник</title>
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="{{ url_for('static', path='img/icon.svg') }}"
+		/>
+		<!-- Google Fonts -->
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<!-- Стили страницы -->
+		<link
+			rel="stylesheet"
+			href="{{ url_for('static', path='style/no-plan.css') }}"
+		/>
+	</head>
+
+	<body>
+		<!-- Header -->
+		<header class="header logo-centered">
+			<div class="logo">
+				<img
+					src="{{ url_for('static', path='img/logo.png') }}"
+					alt="Цифровой наставник"
+					class="logo-icon"
+				/>
+			</div>
+		</header>
+
+		<!-- Main content -->
+		<main class="main-content">
+			<h1 class="page-title">Мой прогресс</h1>
+
+			<section class="empty-state">
+				<h2 class="empty-title">Упс, у вас пока нет плана</h2>
+				<p class="empty-subtitle">Сгенеририруем?</p>
+
+				<img
+					src="{{ url_for('static', path='img/no-plan-robot.png') }}"
+					alt="Иллюстрация: нет плана"
+					class="robot-illustration"
+				/>
+			</section>
+
+			<!-- CTA -->
+			<button
+				type="button"
+				class="generate-button"
+				onclick="window.location.href = '/form'"
+			>
+				<img
+					src="{{ url_for('static', path='img/icon_button_1.png') }}"
+					alt=""
+				/>
+				<span>Сгенерировать план</span>
+			</button>
+		</main>
+	</body>
+</html>

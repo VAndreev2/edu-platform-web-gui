@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Индивидуальный образовательный план</title>
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="{{ url_for('static', path='img/icon.svg') }}"
+		/>
+		<!-- Подключаем обновлённые стили -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="/static/style/form.css" />
+	</head>
+	<body>
+		<div class="main-container">
+			<!-- Центральная карточка с формой -->
+			<section
+				class="card"
+				aria-label="Форма построения образовательного плана"
+			>
+				<!-- Иконка в верхней части карточки -->
+				<div class="icon-box" aria-hidden="true">
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="32"
+						height="32"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						class="icon"
+					>
+						<path
+							d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+						></path>
+						<path d="M22 10v6"></path>
+						<path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+					</svg>
+				</div>
+				<h1 class="title">Индивидуальный образовательный план</h1>
+				<p class="subtitle">
+					Заполните форму, чтобы создать персонализированную траекторию обучения
+				</p>
+				<!-- Форма. method и action оставлены пустыми, т.к. отправка происходит через JS -->
+				<form class="form-fields">
+					<!-- Цель обучения -->
+					<div class="form-group">
+						<label class="label" for="goal">Цель обучения</label>
+						<textarea
+							id="goal"
+							name="goal"
+							class="textarea"
+							placeholder="Например: Поступить в ВШЭ на направление 'Прикладная математика'"
+							required
+						></textarea>
+					</div>
+					<!-- Интересы -->
+					<div class="form-group">
+						<label class="label" for="interests"
+							>Интересы (через запятую)</label
+						>
+						<input
+							type="text"
+							id="interests"
+							name="interests"
+							class="input-field"
+							placeholder="Программирование, Математика, Машинное обучение"
+							required
+						/>
+					</div>
+					<!-- Бюджет и Время на обучение в день -->
+					<div class="fields-row">
+						<!-- Бюджет -->
+						<div class="form-group">
+							<label class="label" for="budget">Бюджет</label>
+							<div class="custom-dropdown">
+								<button
+									type="button"
+									id="budget"
+									role="combobox"
+									aria-haspopup="listbox"
+									aria-expanded="false"
+									aria-autocomplete="none"
+									class="select-button"
+								>
+									<span>0 – 2000 ₽</span>
+									<svg
+										xmlns="http://www.w3.org/2000/svg"
+										width="24"
+										height="24"
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										class="chevron"
+									>
+										<path d="m6 9 6 6 6-6"></path>
+									</svg>
+								</button>
+								<select aria-hidden="true" tabindex="-1" class="hidden-select">
+									<option value="0-2000₽ в месяц" selected>0 – 2000 ₽</option>
+									<option value="2000-6000₽ в месяц">2000 – 6000 ₽</option>
+									<option value="10000-20000₽ в месяц">
+										10 000 – 20 000 ₽
+									</option>
+									<option value="От 20000₽ в месяц">От 20 000 ₽</option>
+								</select>
+							</div>
+						</div>
+						<!-- Время на обучение -->
+						<div class="form-group">
+							<label class="label" for="employment"
+								>Время на обучение в день</label
+							>
+							<div class="custom-dropdown">
+								<button
+									type="button"
+									id="employment"
+									role="combobox"
+									aria-haspopup="listbox"
+									aria-expanded="false"
+									aria-autocomplete="none"
+									class="select-button"
+								>
+									<span>2 часа</span>
+									<svg
+										xmlns="http://www.w3.org/2000/svg"
+										width="24"
+										height="24"
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										class="chevron"
+									>
+										<path d="m6 9 6 6 6-6"></path>
+									</svg>
+								</button>
+								<select aria-hidden="true" tabindex="-1" class="hidden-select">
+									<option value="2 часа в день" selected>2 часа</option>
+									<option value="4 часа в день">4 часа</option>
+									<option value="6 часов в день">6 часов</option>
+								</select>
+							</div>
+						</div>
+					</div>
+					<!-- Текущие навыки -->
+					<div class="form-group">
+						<label class="label" for="skills"
+							>Текущие навыки (через запятую)</label
+						>
+						<input
+							type="text"
+							id="skills"
+							name="skills"
+							class="input-field"
+							placeholder="Python, Базовая линейная алгебра"
+							required
+						/>
+					</div>
+					<!-- Предпочтения по обучению -->
+					<div class="form-group">
+						<label class="label" for="learning_preference"
+							>Предпочтения по обучению</label
+						>
+						<input
+							type="text"
+							id="learning_preference"
+							name="learning_preference"
+							class="input-field"
+							placeholder="Онлайн-курсы и самостоятельное изучение"
+							required
+						/>
+					</div>
+					<!-- Класс -->
+					<div class="form-group">
+						<label class="label" for="grade">Класс</label>
+						<div class="custom-dropdown">
+							<button
+								type="button"
+								id="grade"
+								role="combobox"
+								aria-haspopup="listbox"
+								aria-expanded="false"
+								aria-autocomplete="none"
+								class="select-button"
+							>
+								<span>10 класс</span>
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="24"
+									height="24"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									class="chevron"
+								>
+									<path d="m6 9 6 6 6-6"></path>
+								</svg>
+							</button>
+							<select aria-hidden="true" tabindex="-1" class="hidden-select">
+								<option value="10 класс" selected>10 класс</option>
+								<option value="11 класс">11 класс</option>
+							</select>
+						</div>
+					</div>
+					<!-- Кнопка отправки -->
+					<button id="generateBtn" type="submit" class="submit-button">
+						<span id="btnText">Создать траекторию обучения</span>
+						<!-- Иконка стрелки -->
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							class="icon-right"
+						>
+							<path d="M5 12h14"></path>
+							<path d="m12 5 7 7-7 7"></path>
+						</svg>
+						<!-- Индикатор загрузки -->
+						<svg
+							id="btnLoader"
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="4"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							class="loader hidden"
+						>
+							<circle
+								class="opacity-25"
+								cx="12"
+								cy="12"
+								r="10"
+								stroke="currentColor"
+							></circle>
+							<path
+								class="opacity-75"
+								fill="currentColor"
+								d="M4 12a8 8 0 018-8v8z"
+							></path>
+						</svg>
+					</button>
+				</form>
+			</section>
+		</div>
+		<!-- Сценарии: сохраняем логику исходного проекта -->
+		<script>
+			document.addEventListener('DOMContentLoaded', () => {
+				const form = document.querySelector('form')
+				const btn = document.getElementById('generateBtn')
+				const btnText = document.getElementById('btnText')
+				const btnLoader = document.getElementById('btnLoader')
+				form.addEventListener('submit', async e => {
+					e.preventDefault()
+
+					btn.disabled = true
+					btnText.textContent = 'Генерация траектории обучения...'
+					btnLoader.classList.remove('hidden')
+
+					const formData = {
+						goal: document.getElementById('goal').value,
+						interests: document.getElementById('interests').value,
+						budget: document.getElementById('budget').nextElementSibling.value,
+						employment:
+							document.getElementById('employment').nextElementSibling.value,
+						skills: document.getElementById('skills').value,
+						learning_preference: document.getElementById('learning_preference')
+							.value,
+						grade: document.getElementById('grade').nextElementSibling.value,
+					}
+
+					console.log(
+						'JSON, отправляемый в модель:',
+						JSON.stringify(formData, null, 2),
+					)
+
+					try {
+						const response = await fetch(
+							'/education-path/generate/?user_id=123',
+							{
+								method: 'POST',
+								headers: { 'Content-Type': 'application/json' },
+								body: JSON.stringify(formData),
+							},
+						)
+
+						if (!response.ok) throw new Error(`Ошибка: ${response.status}`)
+
+						const result = await response.json()
+						console.log('Результат модели:', result)
+
+						// После успешной генерации перенаправляем на страницу траектории
+						window.location.href = `/trajectory`
+					} catch (err) {
+						console.error(err)
+						alert('Произошла ошибка при генерации плана. Попробуйте снова.')
+					} finally {
+						btn.disabled = false
+						btnText.textContent = 'Создать траекторию обучения'
+						btnLoader.classList.add('hidden')
+					}
+				})
+			})
+
+			document.addEventListener('DOMContentLoaded', () => {
+				// Находим все пары button[role="combobox"] и соседний <select>
+				document.querySelectorAll("button[role='combobox']").forEach(button => {
+					const container = button.parentElement
+					const select = container.querySelector('select')
+					if (!select) return
+
+					// Спрячем оригинальный select (оставим его в DOM для отправки формы)
+					select.style.position = 'absolute'
+					select.style.width = '1px'
+					select.style.height = '1px'
+					select.style.padding = '0'
+					select.style.margin = '-1px'
+					select.style.overflow = 'hidden'
+					select.style.clip = 'rect(0 0 0 0)'
+					select.style.border = '0'
+					select.setAttribute('aria-hidden', 'true')
+					select.tabIndex = -1
+
+					// Подготовим DOM для кастомного списка
+					container.classList.add('custom-dropdown')
+					if (container.querySelector('.custom-dropdown__list')) return
+					const list = document.createElement('div')
+					list.className = 'custom-dropdown__list'
+					list.setAttribute('role', 'listbox')
+
+					Array.from(select.options).forEach(opt => {
+						const item = document.createElement('div')
+						item.className = 'custom-dropdown__item'
+						item.setAttribute('role', 'option')
+						item.dataset.value = opt.value
+						item.textContent = opt.textContent.trim()
+						if (opt.selected) {
+							button.querySelector('span').textContent = opt.textContent.trim()
+						}
+						item.addEventListener('click', () => {
+							select.value = item.dataset.value
+							const span = button.querySelector('span')
+							if (span) span.textContent = item.textContent
+							hideList()
+							select.dispatchEvent(new Event('change', { bubbles: true }))
+						})
+						list.appendChild(item)
+					})
+					container.appendChild(list)
+
+					const showList = () => {
+						list.style.display = 'block'
+						button.setAttribute('aria-expanded', 'true')
+					}
+					const hideList = () => {
+						list.style.display = 'none'
+						button.setAttribute('aria-expanded', 'false')
+					}
+
+					button.addEventListener('click', e => {
+						e.stopPropagation()
+						const isOpen = list.style.display === 'block'
+						document.querySelectorAll('.custom-dropdown__list').forEach(l => {
+							if (l !== list) l.style.display = 'none'
+						})
+						if (isOpen) hideList()
+						else showList()
+					})
+					document.addEventListener('click', e => {
+						if (!container.contains(e.target)) hideList()
+					})
+					document.addEventListener('keydown', e => {
+						if (e.key === 'Escape') hideList()
+					})
+					container.addEventListener('keydown', e => {
+						const items = Array.from(
+							list.querySelectorAll('.custom-dropdown__item'),
+						)
+						if (!items.length || list.style.display !== 'block') return
+						const activeIndex = items.findIndex(it =>
+							it.classList.contains('active'),
+						)
+						if (e.key === 'ArrowDown') {
+							e.preventDefault()
+							const next = (activeIndex + 1) % items.length
+							items.forEach(i => i.classList.remove('active'))
+							items[next].classList.add('active')
+							items[next].scrollIntoView({ block: 'nearest' })
+						} else if (e.key === 'ArrowUp') {
+							e.preventDefault()
+							const prev = (activeIndex - 1 + items.length) % items.length
+							items.forEach(i => i.classList.remove('active'))
+							items[prev].classList.add('active')
+							items[prev].scrollIntoView({ block: 'nearest' })
+						} else if (e.key === 'Enter') {
+							e.preventDefault()
+							const current =
+								items.find(it => it.classList.contains('active')) || items[0]
+							if (current) current.click()
+						}
+					})
+				})
+			})
+		</script>
+	</body>
+</html>

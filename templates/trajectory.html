@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Индивидуальный образовательный план</title>
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="{{ url_for('static', path='img/icon.svg') }}"
+		/>
+		<!-- Google Font for consistent typography -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<!-- Custom styles for this page -->
+		<link rel="stylesheet" href="/static/style/trajectory.css" />
+	</head>
+	<body>
+		<div class="page-container">
+			<!-- Header with navigation and titles -->
+			<header class="header">
+				<a href="/form" class="return-link">
+					<!-- Arrow icon reused from the original template to preserve existing semantics -->
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						class="icon"
+					>
+						<path d="m12 19-7-7 7-7"></path>
+						<path d="M19 12H5"></path>
+					</svg>
+					<span>Вернуться к форме</span>
+				</a>
+				<h1 class="title">Ваша траектория обучения</h1>
+				<p class="subtitle">
+					Персонализированный план на 6 месяцев для достижения вашей цели
+				</p>
+				<button id="editPlanBtn" class="edit-button">
+					<!-- Pencil icon reused from the original template -->
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						class="icon"
+					>
+						<path d="M12 20h9"></path>
+						<path
+							d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"
+						></path>
+					</svg>
+					Адаптировать траекторию
+				</button>
+			</header>
+
+			<!-- Timeline section -->
+			<section class="timeline-section">
+				<div class="timeline-wrapper">
+					<!-- Horizontal line connecting the circles -->
+					<div class="timeline-line"></div>
+					{% for month in plan.plan %}
+					<div class="timeline-item">
+						<div class="circle"><span>{{ month.month }}</span></div>
+						<div class="month-label">Месяц {{ month.month }}</div>
+
+						<div class="tooltip">
+							<div class="tooltip-inner">
+								<div>
+									<span class="emoji">🎯</span>
+									<div class="text-block">
+										<strong>Фокус:</strong><br />
+										<span class="focus-text"><b>{{ month.focus }}</b></span>
+									</div>
+								</div>
+
+								<div>
+									<span class="emoji">🏆</span>
+									<div class="text-block">
+										<strong>Результат:</strong><br />
+										<span class="result-text">{{ month.result }}</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					{% endfor %}
+				</div>
+			</section>
+
+			<!-- Cards section -->
+			<section class="cards-section">
+				<!-- Expected Outcome card -->
+				<div class="card card-outcome">
+					<div class="card-header">
+						<div class="card-icon target-icon">
+							<!-- Target icon reused from the original template -->
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								width="24"
+								height="24"
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								class="icon"
+							>
+								<circle cx="12" cy="12" r="10"></circle>
+								<circle cx="12" cy="12" r="6"></circle>
+								<circle cx="12" cy="12" r="2"></circle>
+							</svg>
+						</div>
+						<h3 class="card-title">Ожидаемый результат</h3>
+					</div>
+					<p class="card-text">{{ plan.expected_outcome }}</p>
+				</div>
+				<!-- Tips and risks card -->
+				<div class="card card-tips">
+					<div class="card-header">
+						<div class="card-icon tips-icon">
+							<!-- Triangle alert icon reused -->
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								width="24"
+								height="24"
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								class="icon"
+							>
+								<path
+									d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"
+								></path>
+								<path d="M12 9v4"></path>
+								<path d="M12 17h.01"></path>
+							</svg>
+						</div>
+						<h3 class="card-title">Советы и риски</h3>
+					</div>
+					<ul class="card-list">
+						{% if plan.risks_and_tips %}
+						<li class="risk-item">{{ plan.risks_and_tips }}</li>
+						{% else %}
+						<li class="risk-item">Нет данных</li>
+						{% endif %}
+					</ul>
+				</div>
+				<!-- Recommended resources card -->
+				<div class="card card-resources">
+					<div class="card-header">
+						<div class="card-icon resources-icon">
+							<!-- Book icon reused -->
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								width="24"
+								height="24"
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								class="icon"
+							>
+								<path d="M10 2v8l3-3 3 3V2"></path>
+								<path
+									d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"
+								></path>
+							</svg>
+						</div>
+						<h3 class="card-title">Рекомендуемые ресурсы</h3>
+					</div>
+					<ul class="card-list">
+						{% for res in plan.recommended_resources %}
+						<li class="resource-item">
+							<a href="{{ res.link }}" target="_blank" class="resource-link">
+								{{ res.title }}
+							</a>
+							<div class="resource-level">{{ res.level }}</div>
+						</li>
+						{% else %}
+						<li class="resource-item">Ресурсы не найдены</li>
+						{% endfor %}
+					</ul>
+				</div>
+			</section>
+
+			<!-- Modal window for editing the plan (kept intact for existing JS logic) -->
+			<!-- Adaptation modal overlay -->
+			<div id="editPlanModal" class="adapt-modal-overlay">
+				<div class="modal adapt-modal">
+					<button class="modal-close adapt-close" aria-label="Закрыть">
+						&times;
+					</button>
+					<h2>Адаптировать траекторию обучения</h2>
+					<p class="modal-subtitle">
+						Напишите, как вы хотите адаптировать траекторию обучения. Мы учтем
+						Ваши пожелания.
+					</p>
+					<div class="modal-body">
+						<textarea
+							id="editRequest"
+							class="modal-textarea"
+							placeholder="Ваши пожелания… (например, «Увеличить количество практических заданий»)"
+						></textarea>
+					</div>
+					<div class="modal-actions adapt-actions">
+						<button id="cancelBtn" class="cancel-button adapt-cancel">
+							Отмена
+						</button>
+						<button id="submitBtn" class="send-button adapt-send">
+							Отправить
+						</button>
+					</div>
+				</div>
+			</div>
+			<div class="cta-wrapper">
+				<button type="button" class="adapt-button" id="progressBtn">
+					<span class="btn-text">Мониторинг прогресса</span>
+				</button>
+			</div>
+		</div>
+		<!-- Scripts copied from the original template to preserve functionality -->
+		<script>
+			window.currentPlanId = '{{ plan_id }}'
+			document.addEventListener('DOMContentLoaded', () => {
+				const editBtn = document.getElementById('editPlanBtn')
+				const modal = document.getElementById('editPlanModal')
+				const cancelBtn = document.getElementById('cancelBtn')
+				const submitBtn = document.getElementById('submitBtn')
+				const textarea = document.getElementById('editRequest')
+				const closeBtn = document.querySelector('.adapt-close')
+
+				// Создаём спиннер
+				const btnLoader = document.createElement('span')
+				btnLoader.className = 'loader hidden' // добавь анимацию в CSS
+				btnLoader.style.marginLeft = '8px'
+				btnLoader.innerHTML = '⏳' // можешь заменить на SVG
+				submitBtn.appendChild(btnLoader)
+
+				// Открыть модальное окно
+				editBtn.addEventListener('click', () => {
+					modal.classList.add('active')
+				})
+
+				// Закрыть окно при отмене
+				cancelBtn.addEventListener('click', () => {
+					modal.classList.remove('active')
+					textarea.value = ''
+				})
+
+				// Закрыть окно при клике на иконку закрытия
+				if (closeBtn) {
+					closeBtn.addEventListener('click', () => {
+						modal.classList.remove('active')
+						textarea.value = ''
+					})
+				}
+
+				// Отправка изменений
+				submitBtn.addEventListener('click', async () => {
+					const editRequest = textarea.value.trim()
+					if (!editRequest) {
+						alert('Пожалуйста, введите текст изменений.')
+						return
+					}
+
+					if (!planId) {
+						alert('План не найден. Попробуйте обновить страницу.')
+						return
+					}
+
+					// Анимация кнопки загрузки
+					submitBtn.disabled = true
+					btnLoader.classList.remove('hidden')
+					submitBtn.firstChild.textContent = ' Генерация обновленного плана...'
+
+					try {
+						const response = await fetch(
+							`/education-path/edit/?plan_id=${planId}`,
+							{
+								method: 'POST',
+								headers: { 'Content-Type': 'application/json' },
+								body: JSON.stringify(editRequest),
+							},
+						)
+
+						if (!response.ok) {
+							throw new Error(`Ошибка: ${response.status}`)
+						}
+
+						const data = await response.json()
+						console.log('Обновленный план:', data.plan)
+
+						// Обновляем DOM (если функция существует)
+						if (typeof updateTrajectoryDOM === 'function') {
+							updateTrajectoryDOM(data.plan)
+						} else {
+							// Или просто перезагрузим страницу, чтобы увидеть изменения
+							window.location.reload()
+						}
+
+						// Закрываем окно
+						modal.classList.remove('active')
+						textarea.value = ''
+					} catch (err) {
+						console.error(err)
+						alert('Произошла ошибка при обновлении плана.')
+					} finally {
+						submitBtn.disabled = false
+						submitBtn.firstChild.textContent = 'Отправить изменения'
+						btnLoader.classList.add('hidden')
+					}
+				})
+				const btn = document.getElementById('progressBtn')
+				if (!btn) return
+
+				const text = btn.querySelector('.btn-text')
+				const spinner = btn.querySelector('.btn-spinner')
+
+				btn.addEventListener('click', () => {
+					// визуально показываем загрузку
+					btn.classList.add('loading')
+					text.textContent = 'Загрузка…'
+
+					// даём браузеру отрисовать состояние
+					setTimeout(() => {
+						window.location.href = '/progress'
+					}, 50)
+				})
+			})
+		</script>
+	</body>
+</html>

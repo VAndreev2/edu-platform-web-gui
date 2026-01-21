@@ -1,0 +1,434 @@
+/*
+ * Custom stylesheet for the education trajectory page.
+ * This file completely replaces the previous version while preserving
+ * all existing IDs, names and data attributes used by the backend and JS.
+ * The design is inspired by trajectory_result.png with a modern,
+ * glass‑like interface, soft gradients and responsive behaviour.
+ */
+
+/* Colour variables */
+:root {
+  --primary-start: #4f8cff;
+  --primary-end: #60a5fa;
+  --primary-text: #1f3368;
+  --subtitle-color: #6b7280;
+  --card-bg: rgba(255, 255, 255, 0.6);
+  --card-border: rgba(255, 255, 255, 0.4);
+  --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --accent-tips: #f59e0b;
+  --accent-resources: #10b981;
+}
+
+/* Reset and base styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica Neue, Arial, 'Noto Sans', sans-serif;
+  color: var(--primary-text);
+  background: url('/static/img/bg.png') center/cover no-repeat;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  animation: fade-slide-up 0.6s ease forwards;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.return-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary-end);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.return-link .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.return-link:hover {
+  color: var(--primary-start);
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+  color: var(--primary-text);
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--subtitle-color);
+  margin: 0 auto 2rem;
+  max-width: 600px;
+}
+
+.edit-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--primary-end);
+  color: var(--primary-end);
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.edit-button .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.edit-button:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+  color: var(--primary-start);
+}
+
+/* Timeline */
+.timeline-section {
+  overflow-x: auto;
+  padding-bottom: 3rem;
+}
+
+.timeline-wrapper {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  min-width: 700px;
+  padding: 0 1rem;
+}
+
+.timeline-line {
+  position: absolute;
+  top: calc(50% - 1px);
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(to right, var(--primary-start), var(--primary-end));
+  z-index: 0;
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 120px;
+  padding: 0 10px;
+}
+
+.circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-start), var(--primary-end));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1;
+}
+
+.timeline-item:hover .circle {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3), 0 0 12px rgba(255, 255, 255, 0.5);
+}
+
+.timeline-item.active .circle {
+  transform: scale(1.08);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35), 0 0 18px rgba(255, 255, 255, 0.6);
+}
+
+.month-label {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--primary-text);
+  text-align: center;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: calc(100% + 18px);
+  left: 50%;
+  transform: translateX(-50%) scale(0.95);
+  width: 320px;
+  max-width: 90vw;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 16px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 5;
+  color: var(--primary-text);
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 10px;
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.9) transparent transparent transparent;
+  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.1));
+}
+
+.timeline-item:hover .tooltip,
+.timeline-item.active .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) scale(1);
+  pointer-events: auto;
+}
+
+.tooltip-inner > div {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.tooltip-inner > div:last-child {
+  margin-bottom: 0;
+}
+
+.emoji {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+/* Cards */
+.cards-section {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  padding: 1.5rem;
+  backdrop-filter: blur(20px);
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.target-icon {
+  background: linear-gradient(135deg, var(--primary-start), var(--primary-end));
+}
+
+.tips-icon {
+  background: var(--accent-tips);
+}
+
+.resources-icon {
+  background: var(--accent-resources);
+}
+
+.card-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--primary-text);
+}
+
+.card-text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--primary-text);
+}
+
+.card-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* List item styles for risks and resources */
+.risk-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: var(--primary-text);
+}
+
+.risk-item:last-child {
+  margin-bottom: 0;
+}
+
+.bullet {
+  color: var(--accent-tips);
+  flex-shrink: 0;
+}
+
+.resource-item {
+  border-left: 2px solid rgba(79, 140, 255, 0.3);
+  padding-left: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.resource-item:last-child {
+  margin-bottom: 0;
+}
+
+.resource-link {
+  color: var(--primary-start);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.resource-link:hover {
+  text-decoration: underline;
+}
+
+.resource-level {
+  font-size: 0.85rem;
+  color: var(--subtitle-color);
+}
+
+@keyframes fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .title {
+    font-size: 2rem;
+  }
+  .timeline-wrapper {
+    min-width: 600px;
+  }
+  .circle {
+    width: 64px;
+    height: 64px;
+    font-size: 1.25rem;
+  }
+  .timeline-item {
+    width: 100px;
+  }
+}
+
+@media (max-width: 600px) {
+  .timeline-wrapper {
+    min-width: 500px;
+  }
+  .circle {
+    width: 56px;
+    height: 56px;
+    font-size: 1.1rem;
+  }
+  .month-label {
+    font-size: 0.75rem;
+  }
+  .tooltip {
+    width: 260px;
+    padding: 0.75rem 1rem;
+  }
+  .tooltip-inner > div {
+    font-size: 0.875rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Loader and utility classes used by JS */
+.loader {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Tailwind-like utility classes for dynamic content added by JS */
+.text-blue-600 {
+  color: var(--primary-start);
+}
+
+.hover\:underline:hover {
+  text-decoration: underline;
+}

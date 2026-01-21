@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Индивидуальный образовательный план</title>
+    <!-- Google Font for consistent typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom styles for this page -->
+    <link rel="stylesheet" href="/static/style/trajectory.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <!-- Header with navigation and titles -->
+      <header class="header">
+        <a href="/" class="return-link">
+          <!-- Arrow icon reused from the original template to preserve existing semantics -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="icon"
+          >
+            <path d="m12 19-7-7 7-7"></path>
+            <path d="M19 12H5"></path>
+          </svg>
+          <span>Вернуться к форме</span>
+        </a>
+        <h1 class="title">Ваша траектория обучения</h1>
+        <p class="subtitle">
+          Персонализированный план на 6 месяцев для достижения вашей цели
+        </p>
+        <button id="editPlanBtn" class="edit-button">
+          <!-- Pencil icon reused from the original template -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="icon"
+          >
+            <path d="M12 20h9"></path>
+            <path
+              d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"
+            ></path>
+          </svg>
+          Править план
+        </button>
+      </header>
+
+      <!-- Timeline section -->
+      <section class="timeline-section">
+        <div class="timeline-wrapper">
+          <!-- Horizontal line connecting the circles -->
+          <div class="timeline-line"></div>
+          <!-- Month 1 -->
+          <div class="timeline-item">
+            <div class="circle"><span>1</span></div>
+            <div class="month-label">Месяц 1</div>
+            <div id="month1" class="tooltip">
+              <div class="tooltip-inner">
+                <div>
+                  <span class="emoji">🎯</span>
+                  <strong>Фокус:</strong>
+                  <span class="focus-text"><b></b></span>
+                </div>
+                <div>
+                  <span class="emoji">🏆</span>
+                  <strong>Результат:</strong>
+                  <span class="result-text">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Month 2 -->
+          <div class="timeline-item">
+            <div class="circle"><span>2</span></div>
+            <div class="month-label">Месяц 2</div>
+            <div id="month2" class="tooltip">
+              <div class="tooltip-inner">
+                <div>
+                  <span class="emoji">🎯</span>
+                  <strong>Фокус:</strong>
+                  <span class="focus-text"><b></b></span>
+                </div>
+                <div>
+                  <span class="emoji">🏆</span>
+                  <strong>Результат:</strong>
+                  <span class="result-text">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Month 3 -->
+          <div class="timeline-item">
+            <div class="circle"><span>3</span></div>
+            <div class="month-label">Месяц 3</div>
+            <div id="month3" class="tooltip">
+              <div class="tooltip-inner">
+                <div>
+                  <span class="emoji">🎯</span>
+                  <strong>Фокус:</strong>
+                  <span class="focus-text"><b></b></span>
+                </div>
+                <div>
+                  <span class="emoji">🏆</span>
+                  <strong>Результат:</strong>
+                  <span class="result-text">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Month 4 -->
+          <div class="timeline-item active">
+            <div class="circle"><span>4</span></div>
+            <div class="month-label">Месяц 4</div>
+            <div id="month4" class="tooltip">
+              <div class="tooltip-inner">
+                <div>
+                  <span class="emoji">🎯</span>
+                  <strong>Фокус:</strong>
+                  <span class="focus-text"><b></b></span>
+                </div>
+                <div>
+                  <span class="emoji">🏆</span>
+                  <strong>Результат:</strong>
+                  <span class="result-text">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Month 5 -->
+          <div class="timeline-item">
+            <div class="circle"><span>5</span></div>
+            <div class="month-label">Месяц 5</div>
+            <div id="month5" class="tooltip">
+              <div class="tooltip-inner">
+                <div>
+                  <span class="emoji">🎯</span>
+                  <strong>Фокус:</strong>
+                  <span class="focus-text"><b></b></span>
+                </div>
+                <div>
+                  <span class="emoji">🏆</span>
+                  <strong>Результат:</strong>
+                  <span class="result-text">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Month 6 -->
+          <div class="timeline-item">
+            <div class="circle"><span>6</span></div>
+            <div class="month-label">Месяц 6</div>
+            <div id="month6" class="tooltip">
+              <div class="tooltip-inner">
+                <div>
+                  <span class="emoji">🎯</span>
+                  <strong>Фокус:</strong>
+                  <span class="focus-text"><b></b></span>
+                </div>
+                <div>
+                  <span class="emoji">🏆</span>
+                  <strong>Результат:</strong>
+                  <span class="result-text">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cards section -->
+      <section class="cards-section">
+        <!-- Expected Outcome card -->
+        <div class="card card-outcome">
+          <div class="card-header">
+            <div class="card-icon target-icon">
+              <!-- Target icon reused from the original template -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="icon"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <h3 class="card-title">Ожидаемый результат</h3>
+          </div>
+          <p id="recommendedDescription" class="card-text">
+            <!-- Динамически будет заполнено содержимое -->
+          </p>
+        </div>
+        <!-- Tips and risks card -->
+        <div class="card card-tips">
+          <div class="card-header">
+            <div class="card-icon tips-icon">
+              <!-- Triangle alert icon reused -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="icon"
+              >
+                <path
+                  d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"
+                ></path>
+                <path d="M12 9v4"></path>
+                <path d="M12 17h.01"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Советы и риски</h3>
+          </div>
+          <ul id="risksList" class="card-list"></ul>
+        </div>
+        <!-- Recommended resources card -->
+        <div class="card card-resources">
+          <div class="card-header">
+            <div class="card-icon resources-icon">
+              <!-- Book icon reused -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="icon"
+              >
+                <path d="M10 2v8l3-3 3 3V2"></path>
+                <path
+                  d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Рекомендуемые ресурсы</h3>
+          </div>
+          <ul id="resourcesList" class="card-list"></ul>
+        </div>
+      </section>
+
+      <!-- Modal window for editing the plan (kept intact for existing JS logic) -->
+      <div id="editPlanModal" style="display: none">
+        <div
+          style="
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+          "
+        >
+          <div
+            style="
+              background: white;
+              border-radius: 12px;
+              padding: 24px;
+              width: 400px;
+              max-width: 90%;
+            "
+          >
+            <h2
+              style="
+                font-size: 18px;
+                font-weight: bold;
+                margin-bottom: 8px;
+              "
+            >
+              Редактирование плана обучения
+            </h2>
+            <p style="font-size: 14px; color: #555; margin-bottom: 16px">
+              Опишите, какие изменения вы хотели бы внести в план обучения
+            </p>
+            <textarea
+              id="editRequest"
+              placeholder="Например: Хочу добавить больше практических заданий по машинному обучению и сократить время на теорию"
+              style="
+                width: 100%;
+                min-height: 120px;
+                padding: 8px;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                resize: none;
+              "
+            ></textarea>
+            <div
+              style="
+                margin-top: 16px;
+                display: flex;
+                justify-content: flex-end;
+                gap: 8px;
+              "
+            >
+              <button
+                id="cancelBtn"
+                style="
+                  padding: 8px 12px;
+                  border-radius: 8px;
+                  border: 1px solid #ccc;
+                  background: #f0f0f0;
+                "
+              >
+                Отмена
+              </button>
+              <button
+                id="submitBtn"
+                style="
+                  padding: 8px 12px;
+                  border-radius: 8px;
+                  border: none;
+                  background: #3b82f6;
+                  color: white;
+                "
+              >
+                Отправить изменения
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Scripts copied from the original template to preserve functionality -->
+    <script>
+      window.currentPlanId = "{{ plan_id }}";
+      document.addEventListener("DOMContentLoaded", () => {
+        const editBtn = document.getElementById("editPlanBtn");
+        const modal = document.getElementById("editPlanModal");
+        const cancelBtn = document.getElementById("cancelBtn");
+        const submitBtn = document.getElementById("submitBtn");
+        const textarea = document.getElementById("editRequest");
+
+        // Извлекаем plan_id из URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const planId = urlParams.get("plan_id");
+
+        // Создаём спиннер
+        const btnLoader = document.createElement("span");
+        btnLoader.className = "loader hidden"; // добавь анимацию в CSS
+        btnLoader.style.marginLeft = "8px";
+        btnLoader.innerHTML = "⏳"; // можешь заменить на SVG
+        submitBtn.appendChild(btnLoader);
+
+        // Открыть модальное окно
+        editBtn.addEventListener("click", () => {
+          modal.style.display = "flex";
+        });
+
+        // Закрыть окно при отмене
+        cancelBtn.addEventListener("click", () => {
+          modal.style.display = "none";
+          textarea.value = "";
+        });
+
+        // Отправка изменений
+        submitBtn.addEventListener("click", async () => {
+          const editRequest = textarea.value.trim();
+          if (!editRequest) {
+            alert("Пожалуйста, введите текст изменений.");
+            return;
+          }
+
+          if (!planId) {
+            alert("План не найден. Попробуйте обновить страницу.");
+            return;
+          }
+
+          // Анимация кнопки загрузки
+          submitBtn.disabled = true;
+          btnLoader.classList.remove("hidden");
+          submitBtn.firstChild.textContent = " Генерация обновленного плана...";
+
+          try {
+            const response = await fetch(`/education-path/edit/?plan_id=${planId}`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(editRequest),
+            });
+
+            if (!response.ok) {
+              throw new Error(`Ошибка: ${response.status}`);
+            }
+
+            const data = await response.json();
+            console.log("Обновленный план:", data.plan);
+
+            // Обновляем DOM (если функция существует)
+            if (typeof updateTrajectoryDOM === "function") {
+              updateTrajectoryDOM(data.plan);
+            } else {
+              // Или просто перезагрузим страницу, чтобы увидеть изменения
+              window.location.reload();
+            }
+
+            // Закрываем окно
+            modal.style.display = "none";
+            textarea.value = "";
+          } catch (err) {
+            console.error(err);
+            alert("Произошла ошибка при обновлении плана.");
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.firstChild.textContent = "Отправить изменения";
+            btnLoader.classList.add("hidden");
+          }
+        });
+      });
+
+      document.addEventListener("DOMContentLoaded", async () => {
+        try {
+          // Получаем plan_id из URL
+          const params = new URLSearchParams(window.location.search);
+          const planId = params.get("plan_id");
+          if (!planId) {
+            console.error("❌ Не указан plan_id в URL");
+            return;
+          }
+
+          // Загружаем сам JSON с плана
+          const response = await fetch(`/trajectory/show/${planId}`);
+          const planData = await response.json();
+
+          if (!planData.plan || !Array.isArray(planData.plan)) {
+            console.error("❌ Некорректные данные плана:", planData);
+            return;
+          }
+
+          // Проходим по каждому месяцу и вставляем значения
+          planData.plan.forEach((month) => {
+            const container = document.getElementById(`month${month.month}`);
+            if (!container) return;
+
+            // 🎯 Фокус
+            const focusEl = container.querySelector(".focus-text b");
+            if (focusEl) focusEl.textContent = month.focus || "—";
+
+            // 📘 Курс
+            const courseLink = container.querySelector(".course-text");
+            if (courseLink) {
+              courseLink.textContent = month.course || "—";
+              courseLink.href = month.course_link || "#";
+              if (month.course_link) {
+                courseLink.setAttribute("target", "_blank"); // открывать в новой вкладке
+                courseLink.classList.add("text-blue-600", "hover:underline");
+              }
+            }
+
+            // ⏱ Длительность
+            const durationEl = container.querySelector(".duration-text");
+            if (durationEl) durationEl.textContent = month.duration || "—";
+
+            // 🏆 Результат
+            const resultEl = container.querySelector(".result-text");
+            if (resultEl) resultEl.textContent = month.result || "—";
+          });
+
+          // 🔹 Вставляем общий результат (expected_outcome)
+          const descEl = document.getElementById("recommendedDescription");
+          if (descEl) {
+            descEl.textContent =
+              planData.expected_outcome ||
+              "Описание образовательной траектории отсутствует.";
+          }
+
+          // --- Советы и риски ---
+          const risksList = document.getElementById("risksList");
+          // Проверяем, что поле есть и оно не пустое
+          if (risksList && planData.risks_and_tips) {
+            risksList.innerHTML = ""; // очищаем старый контент
+
+            // Если в JSON поле "risks_and_tips" — это строка
+            if (typeof planData.risks_and_tips === "string") {
+              const li = document.createElement("li");
+              li.className = "risk-item";
+              li.innerHTML = `
+                <span class="bullet">•</span>
+                <span>${planData.risks_and_tips}</span>
+              `;
+              risksList.appendChild(li);
+            }
+            // Если "risks_and_tips" — это массив советов
+            else if (Array.isArray(planData.risks_and_tips)) {
+              planData.risks_and_tips.forEach((tip) => {
+                const li = document.createElement("li");
+                li.className = "risk-item";
+                li.innerHTML = `
+                  <span class="bullet">•</span>
+                  <span>${tip}</span>
+                `;
+                risksList.appendChild(li);
+              });
+            }
+          }
+
+          const resourcesList = document.getElementById("resourcesList");
+          if (
+            resourcesList &&
+            planData.recommended_resources &&
+            Array.isArray(planData.recommended_resources)
+          ) {
+            resourcesList.innerHTML = ""; // очищаем старый контент
+
+            planData.recommended_resources.forEach((res) => {
+              const li = document.createElement("li");
+              li.className = "resource-item";
+              li.innerHTML = `
+                <a href="${res.link}" target="_blank" class="resource-link">
+                  ${res.title}
+                </a><br />
+                <span class="resource-level">${res.level}</span>
+              `;
+              resourcesList.appendChild(li);
+            });
+          }
+          console.log("✅ Данные успешно подставлены из JSON");
+        } catch (err) {
+          console.error("❌ Ошибка загрузки данных плана:", err);
+        }
+      });
+    </script>
+  </body>
+</html>

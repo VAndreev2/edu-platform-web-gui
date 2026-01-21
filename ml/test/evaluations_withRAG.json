@@ -1,0 +1,1702 @@
+[
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 8,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 4,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 10,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 8,
+    "progressive_complexity": 8,
+    "resource_relevance": 10,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 8,
+    "progressive_complexity": 8,
+    "resource_relevance": 10,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 8,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 10,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 3,
+    "risk_mitigation_present": 8,
+    "url_availability": 0
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 8,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 8,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 4,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 8,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 8,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 8,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 8,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 8,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 8,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 8,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 8,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 10,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 4,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 8,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 9,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 7,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 7,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 4,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 9,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 10,
+    "diversity_of_subjects": 4,
+    "progressive_complexity": 8,
+    "resource_relevance": 7,
+    "practical_orientation": 5,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 6,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 4,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 7,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 3,
+    "practical_orientation": 9,
+    "level_and_diversity": 4,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  },
+  {
+    "goal_alignment": 5,
+    "diversity_of_subjects": 3,
+    "progressive_complexity": 8,
+    "resource_relevance": 0,
+    "practical_orientation": 5,
+    "level_and_diversity": 6,
+    "risk_mitigation_present": 8,
+    "url_availability": 9
+  }
+]

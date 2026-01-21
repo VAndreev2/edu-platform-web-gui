@@ -1,0 +1,199 @@
+{% set months = { 1: 'января', 2: 'февраля', 3: 'марта', 4: 'апреля', 5: 'мая',
+6: 'июня', 7: 'июля', 8: 'августа', 9: 'сентября', 10: 'октября', 11: 'ноября',
+12: 'декабря' } %}
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Мой прогресс</title>
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="{{ url_for('static', path='img/icon.svg') }}"
+		/>
+		<!-- Google font to match the original design -->
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			href="{{ url_for('static', path='style/progress.css') }}"
+		/>
+	</head>
+	<body
+		data-icon-blue="{{ url_for('static', path='img/mark_blue.svg') }}"
+		data-avatar="{{ url_for('static', path='img/avatar.png') }}"
+	>
+		<div class="wrapper">
+			<!-- Top header with centered logo and profile pill on the right -->
+			<header class="header logo-centered">
+				<div class="logo">
+					<img
+						src="{{ url_for('static', path='img/logo.png') }}"
+						alt="Логотип"
+					/>
+				</div>
+			</header>
+
+			<main class="content">
+				<h1>Мой прогресс</h1>
+				<div class="goal-info">
+					<span class="goal"
+						>Цель: <strong>{{ user_request.goal }}</strong></span
+					>
+					<span class="duration">Срок: <strong>6&nbsp;месяцев</strong></span>
+					<span class="start"
+						>Начало:
+						<strong
+							><strong>
+								{{ generated_at.day }} {{ months[generated_at.month] }} {{
+								generated_at.year }}
+							</strong></strong
+						></span
+					>
+				</div>
+				<!-- Top row containing: circular progress, tasks list and monthly progress -->
+				<div class="top-row">
+					<!-- Progress card: uses data attributes for completed tasks -->
+					<div class="progress-card card" data-completed="0">
+						<div class="circle-container">
+							<svg class="progress-ring" width="140" height="140">
+								<!-- background circle -->
+								<circle class="bg-circle" cx="70" cy="70" r="60" />
+								<!-- progress circle -->
+								<circle class="progress-circle" cx="70" cy="70" r="60" />
+							</svg>
+							<div class="progress-text">
+								<span class="percent-value">35</span
+								><span class="percent-symbol">%</span>
+							</div>
+						</div>
+						<div class="task-count">
+							<span class="done">0</span> /
+							<span class="total">{{ progress.tasks | length }}</span>
+							заданий выполнено
+						</div>
+						<div class="pace">Темп: <span>В графике</span></div>
+					</div>
+					<!-- Tasks card: list of upcoming tasks defined via data attribute -->
+					<div class="tasks-card card">
+						<h2>Ближайшие шаги</h2>
+						<ul class="tasks-list"></ul>
+					</div>
+					<!-- Monthly progress card: initial percentages stored in data attribute -->
+					<div class="months-card card" data-months="0,0,0,0,0,0">
+						<h2>Мой прогресс по месяцам</h2>
+						<div class="months-chart"></div>
+					</div>
+				</div>
+				<!-- Bottom row: state evaluation, learner profile and warning -->
+				<div class="bottom-row">
+					<div class="state-card card">
+						<h2>Оценка состояния</h2>
+						<ul class="state-list">
+							<li>
+								<img src="{{ url_for('static', path='img/point.svg') }}" />
+								<span
+									>Сложность: {{ progress.state_assessment.difficulty }} /
+									10</span
+								>
+							</li>
+							<li>
+								<img src="{{ url_for('static', path='img/point.svg') }}" />
+								<span
+									>Интерес: {{ progress.state_assessment.interest }} / 10</span
+								>
+							</li>
+							<li>
+								<img src="{{ url_for('static', path='img/point.svg') }}" />
+								<span
+									>Комментарий: “{{ progress.state_assessment.comment }}”</span
+								>
+							</li>
+						</ul>
+					</div>
+					<div class="profile-card card">
+						<h2>Профиль обучающегося</h2>
+						<div class="profile-info">
+							<img
+								src="{{ url_for('static', path='img/avatar.png') }}"
+								alt="Студент"
+								class="student-avatar"
+							/>
+							<div class="grade">{{ user_request.grade }}</div>
+						</div>
+					</div>
+					<div class="warning-card card">
+						<h2>
+							<img
+								src="{{ url_for('static', path='img/warning.svg') }}"
+								alt="Предупреждение"
+							/>
+							Обратите внимание!!
+						</h2>
+						<p>{{ progress.warning.message }}</p>
+					</div>
+				</div>
+				<!-- Call-to-action button at the bottom -->
+
+				<div class="cta-wrapper">
+					<button
+						type="button"
+						class="adapt-button"
+						onclick="window.location.href = '/trajectory'"
+					>
+						Общая траектория
+					</button>
+				</div>
+			</main>
+		</div>
+		<!-- Modal structure: hidden by default -->
+		<div class="modal-overlay hidden">
+			<div class="modal">
+				<button class="modal-close" aria-label="Закрыть">&times;</button>
+				<h2>Готов к заданию?</h2>
+				<div class="modal-body">
+					<ul class="task-steps"></ul>
+				</div>
+				<div class="modal-actions">
+					<button class="approve-button">
+						<img
+							src="{{ url_for('static', path='img/mark_white.svg') }}"
+							alt="Одобрить"
+						/>Одобряю!
+					</button>
+					<button class="cancel-button">Отмена</button>
+				</div>
+			</div>
+		</div>
+		<!-- Modal for adaptation -->
+		<div class="adapt-modal-overlay hidden">
+			<div class="modal adapt-modal">
+				<button class="modal-close adapt-close" aria-label="Закрыть">
+					&times;
+				</button>
+				<h2>Адаптировать траекторию обучения</h2>
+				<p class="modal-subtitle">
+					Напишите, как вы хотите адаптировать траекторию обучения. Мы учтем
+					Ваши пожелания.
+				</p>
+				<div class="modal-body">
+					<textarea
+						class="modal-textarea"
+						placeholder="Ваши пожелания… (например, «Увеличить количество практических заданий»)"
+					></textarea>
+				</div>
+				<div class="modal-actions adapt-actions">
+					<button class="cancel-button adapt-cancel">Отмена</button>
+					<button class="send-button adapt-send">Отправить</button>
+				</div>
+			</div>
+		</div>
+		<script src="{{ url_for('static', path='js/progress.js') }}"></script>
+		<script id="progress-tasks" type="application/json">
+			{{ progress.tasks | tojson }}
+		</script>
+	</body>
+</html>
